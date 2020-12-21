@@ -3,4 +3,4 @@
 http://koalajsq.com
 
 KoalaVPN最新网址 
-http://www.koalaxz.club
+hagd.lglczs.com
