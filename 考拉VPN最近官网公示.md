@@ -3,4 +3,4 @@
 http://koalajsq.com
 
 Koala VPN 最新下载/更新网址为： 
-kljs7.lglczs.com
+kljs3.lglczs.com
