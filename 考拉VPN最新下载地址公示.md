@@ -2,4 +2,4 @@
 
 防走丢地址为： http://koalajsq.com （请添加至收藏夹 注意：**这个是防走丢地址 不是下载地址** 👇下面的才是下载地址）
 
-Koala VPN 最新下载/更新网址为： kk2.juzehui.com **（这个才是下载地址）**
+Koala VPN 最新下载/更新网址为： kk3.juzehui.com **（这个才是下载地址）**
