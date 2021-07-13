@@ -2,4 +2,4 @@
 
 防走丢地址为： https://github.com/koalavpn/announcement/wiki （请添加至收藏夹 注意：**这个是防走丢地址 不是下载地址** 👇下面的才是下载地址）
 
-Koala VPN 最新下载/更新网址为： koalaxz.club **（这个才是下载地址）**
+Koala VPN 最新下载/更新网址为： k10.juzehui.com **（这个才是下载地址）**
